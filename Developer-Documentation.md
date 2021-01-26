@@ -1,0 +1,18 @@
+Following we will present the available documentation.
+
+- [Developers ‐ VariaMos vision](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-vision)
+- [Developers ‐ VariaMos ubiquitous language](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-ubiquitous-language)
+- [Developers ‐ VariaMos installation](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation)
+- [Developers ‐ VariaMos architecture](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture)
+- [Developers ‐ VariaMos architecture design rationale](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-rationale)
+- [Developers ‐ VariaMos architecture design systematic approach](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-systematic-approach)
+- [Developers ‐ VariaMos code style](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-code-style)
+- [Developers ‐ VariaMos model classes](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-model-classes)
+- [Developers ‐ VariaMos new model creation](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation)
+- [Developers ‐ VariaMos data storage](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
+- [Developers - VariaMosGraph classes](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-classes)
+- [Developers ‐ GlobalModal Component](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-GlobalModal-Component)
+- [Developers ‐ VariaMos testing](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-testing)
+- [Developers ‐ VariaMos continuous integration approach](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-continuous-integration-approach)
+- [Developers ‐ VariaMos useful examples](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-useful-examples)
+- [Developers ‐ VariaMos mxGraph examples](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-mxGraph-examples)
