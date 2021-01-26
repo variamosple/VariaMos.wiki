@@ -2,10 +2,15 @@
 VariaMos is a modeling tool and a framework, that can be easily extended, and that allows you to define your own models.
 
 # VariaMos online
-You can check a demo of the VariaMos application here: [www.variamos.tk](http://variamos.tk/)
+You can check a demo of the FragOP VariaMos version application here: [www.variamos.tk](http://variamos.tk/)
+You can check a demo of the general VariaMos version application here: [http://193.52.45.42/](http://193.52.45.42/)
 
 # Available documentation
 Following, we will present the available documentation.
+
+## Admin documentation
+
+- [Admin - Install VariaMos container in Linux](Admin---Install-VariaMos-container-in-Linux.md)
 
 ## User documentation
 - [User Documentation](https://github.com/VariaMosORG/VariaMos/wiki/User-Documentation)
