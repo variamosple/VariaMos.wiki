@@ -10,7 +10,7 @@ Following, we will present the available documentation.
 
 ## Admin documentation
 
-- [Admin - Install VariaMos container in Linux](Admin---Install-VariaMos-container-in-Linux.md)
+- [Admin - Install VariaMos container in Linux](https://github.com/variamosple/VariaMos/wiki/Admin---Install-VariaMos-container-in-Linux)
 
 ## User documentation
 - [User Documentation](https://github.com/VariaMosORG/VariaMos/wiki/User-Documentation)
